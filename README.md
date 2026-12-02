@@ -1,1 +1,1 @@
-# stinemarckstrom-sketch.github-io
+# stinemarckstrom-sketch.github.io
